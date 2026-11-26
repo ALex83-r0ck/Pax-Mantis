@@ -168,6 +168,18 @@ fun AppNavigation(
                     }
                 )
                 NavigationItem(
+                    icon = Icons.Default.Spa,
+                    label = "Mein Panik-Plan",
+                    isSelected = currentRoute == "panic_plan",
+                    onClick = {
+                        navController.navigate("panic_plan") {
+                            popUpTo(navController.graph.startDestinationId)
+                            launchSingleTop = true
+                        }
+                        scope.launch { drawerState.close() }
+                    }
+                )
+                NavigationItem(
                     icon = Icons.Default.Favorite,
                     label = "Mein Krisenplan",
                     isSelected = currentRoute == "crisis_plan",
@@ -287,10 +299,15 @@ fun AppNavigation(
                 composable("neutral_messaging") { NeutralMessagingScreen() }
                 composable("shared_reality") { SharedRealityScreen() }
                 composable(MainActivity.ROUTE_PANIC) {
-                    PanicScreen(onOpenCrisisPlan = { navController.navigate("crisis_plan") })
+                    PanicScreen(
+                        onOpenCrisisPlan = { navController.navigate("crisis_plan") },
+                        onOpenPanicPlan = { navController.navigate("panic_plan") }
+                    )
                 }
                 // Bewusst ohne Sperre – siehe CrisisPlanScreen.
                 composable("crisis_plan") { CrisisPlanScreen() }
+                // Ebenfalls ohne Sperre: wird in der Attacke angezeigt – siehe PanicPlanScreen.
+                composable("panic_plan") { PanicPlanScreen() }
                 composable("grounding_54321") { GroundingScreen() }
                 composable("follow_dot") { FollowDotScreen() }
                 composable("find_shapes") { FindShapesScreen() }

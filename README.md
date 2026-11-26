@@ -6,7 +6,8 @@ PaxMentis ist eine Android-App, die als stabiler Anker in psychischen Ausnahmesi
 
 ### 1. Krisen-Kompass (Zentraler Rettungshub)
 Ein intelligentes Modul, das auf Knopfdruck spezialisierte Hilfe bietet:
-*   **Akute Panikhilfe:** Geführte Atem- und Beruhigungsschritte mit direktem Notfall-Kontakt-Button.
+*   **Akute Panikhilfe:** Geführte Atem- und Beruhigungsschritte mit direktem Notfall-Kontakt-Button. Oben steht immer: *„Das ist eine Panikattacke. Sie ist unangenehm, aber nicht gefährlich.“* – mit einem Timer bis zum typischen Höhepunkt nach etwa 10 Minuten, damit die Angst vor der Angst nicht weiter anheizt.
+*   **Mein Panik-Plan:** In einer ruhigen Minute aufschreiben, was in einer Attacke hilft, was nicht hilft und was die Vertrauensperson tun kann. Im Panik-Screen erscheint genau das – in den eigenen Worten und gut lesbar für den Menschen daneben. Lässt sich mit der Vertrauensperson teilen.
 *   **Erdung (5-4-3-2-1 Methode):** Technik gegen Dissoziation und Flashbacks, um die Wahrnehmung ins Hier und Jetzt zurückzuholen.
 *   **Sanfte Hilfe (Depression):** Unterstützung bei Antriebslosigkeit durch "Tiny Steps" (kleine, machbare Aufgaben).
 *   **Sicherer Ort:** Geführte mentale Imagination zur Schaffung eines inneren Rückzugsorts.
